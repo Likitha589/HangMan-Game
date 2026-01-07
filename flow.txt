@@ -1,0 +1,34 @@
+START
+  │
+  ▼
+Initialize Word List
+  │
+  ▼
+Choose Random Word
+  │
+  ▼
+Initialize:
+  ├─ guessed[] array
+  ├─ max_attempts
+  └─ attempts = 0
+  │
+  ▼
+WHILE word not guessed AND attempts < max_attempts
+  │
+  ├─ Display current hangman ASCII art
+  ├─ Display word with blanks & guessed letters
+  ├─ Input guess from user
+  ├─ Check if letter already guessed
+  │     └─ Yes → Show warning
+  ├─ Check if letter is in word
+  │     ├─ Correct → update guessed[]
+  │     └─ Wrong → increment attempts
+  │
+  ▼
+END WHILE
+  │
+  ├─ If word guessed → Player wins
+  └─ If attempts exhausted → Player loses
+  │
+  ▼
+END
